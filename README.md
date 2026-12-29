@@ -2,7 +2,7 @@
 Mod de audio para Majora's Mask 3D compatible con (Azahar y Citra) y Project Kafei 
 # The Lost Whispers
 
-![Portada](TheLostWhispersvertical.jpg)
+![Portada](Portada.jpg)
 
 Mod de audio para Majora's Mask 3D, En colaboración con Project Kafei y para Azahar y Citra.
 ¡¡¡¡¡ Solo para la versión europea Rev 1. !!!!!!!
