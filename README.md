@@ -17,3 +17,9 @@ PRÓXIMA ACTUALIZACIÓN - En curso (sin fecha)
 De un fan para fans
 
 Cortes hechos con Audacity y Citric Composer
+
+INSTALAR EN PROJECT KAFEI:
+1-Descarga su versión 
+2-Extrae los archivos descargados 
+3-Meter la carpeta descargada en: User/Load/Mods.
+(En la carpeta de Project Kafei)
